@@ -1,0 +1,144 @@
+@charset "UTF-8";
+
+body{
+	background-color:grey;
+	min-height: 100vh;
+    display: flex;
+ 
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color:rgb(183, 183, 183);
+}
+#login{
+	
+ 	margin-top:50px;
+ 	margin-left:450px;
+	height:280px;
+	width:400px;
+	background-color:white;
+	border-radius:10px; 
+	
+}
+
+#login label{
+	margin-left:150px;
+	
+}
+
+#login h3{
+	font-family:sans-serif;
+	margin-top:10px;
+	padding-top:10px;
+	text-align:center;
+}
+
+
+
+#login #placehold1 #email,#login #placehold1 #pass{
+	margin-left:50px;
+	margin-top:-30px;
+	border-style:dotted;
+	border-top-style:none;
+	border-left-style:none;
+	border-right-style:none;
+	width:300px;
+	height:30px;
+	
+	
+}
+
+#login #placehold1 #email:focus,#login #placehold1 #pass:focus{
+	outline:none;
+
+	transition: 0.4s ease-in-out;
+	border-color:teal;
+	border-style:solid;
+	border-top-style:none;
+	border-left-style:none;
+	border-right-style:none;
+	box-shadow: 0 4px 8px -2px rgba(0, 128, 128, 0.45);
+}
+
+#login h5
+{
+	text-align:center;
+}
+#login h6{
+	font-size:10px;
+	margin-bottom:5px;
+	display:block;
+	margin-left:50px;
+	color:white;
+}
+#login #but
+{
+	margin-left:50px;
+	margin-top:25px;
+	width:300px;
+	height:30px;
+	text-align:center;
+	background-color:teal;
+	border:none;
+	border-radius:5px;
+	font-size:16px;
+	color:white;
+}
+#login #but:hover
+{
+	cursor:pointer;
+	background-color:#005f7e;
+}
+
+#placehold1:has(input:focus:not(:placeholder-shown)) h6 {
+    color: grey;
+    transition: ease 1s;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-top: 4px;
+    text-align:center;
+}
+
+
+#option {
+    text-align: center;
+    margin-top: 120px;
+}
+
+#option h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+#option h2 {
+    font-size: 16px;
+    font-weight: normal;
+    color: #666;
+}
+
+#toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #d32f2f;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    z-index: 9999;
+    animation: slideIn 0.5s ease, fadeOut 0.5s ease 3s forwards;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to   { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeOut {
+    to { opacity: 0; }
+}
+

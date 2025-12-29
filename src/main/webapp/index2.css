@@ -1,0 +1,160 @@
+ @charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color:#4e4e4e;
+    background-color:#121212;
+    }
+
+
+header {
+    /* position: fixed;
+    top: 0;
+    left: 0;
+    height: 50px;
+    width: 100%;
+    background-color: white;
+    z-index: 10; */
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 50px;
+    width: 100%;
+    background-color: white;
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+header img{
+    height:50px;
+}
+
+header ul{
+ list-style: none;
+    display: inline-flex;
+    margin-left:210px;
+    margin-top:-73px;
+    gap: 15px;
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+header ul li a {
+    font-size: 18px;
+  display: inline-block;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: teal;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+
+
+header ul li a:hover {
+  color:rgb(35, 69, 69);
+transition: ease 0.3s;
+}
+
+
+
+
+#options {
+    margin-top: 100px; 
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#options button {
+    padding: 10px 20px;
+    border: none;
+    background-color: teal;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#options button:hover {
+    background-color: #006666;
+}
+
+ 
+ 
+
+
+.profile-container{
+    position: relative;
+}
+
+.profile-pic{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    cursor: pointer;
+    object-fit: cover;
+    border: 1px solid black;
+}
+
+.profile-dropdown{
+    position: absolute;
+    right: 0px;
+    margin-top:10px;
+   	background-color: #2c2c2c;
+    width: 200px;
+    border-radius: 6px;
+    border:1px solid grey;
+    padding: 12px;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.profile-dropdown p{
+	color:white;
+	text-align:center;
+    font-size: 14px;
+}
+
+.profile-dropdown a{
+	text-decoration: none;
+} 
+.profile-dropdown a h1{
+	display:inline;
+	color: #a5f170;
+	font-size:14px;
+	
+}
+
+.profile-dropdown a h2{
+	display:inline;
+	color: #f06e54;
+	font-size:14px;
+	margin-top:-10px;
+	margin-left:42px;
+	
+}
+
+
+.profile-dropdown.show{
+    display: block;
+}
+ 

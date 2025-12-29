@@ -1,0 +1,89 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color:#4e4e4e;
+/*     background-color:#121212; */
+    }
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    z-index: 10;
+}
+
+header img{
+    margin-left: 40px;
+    height:100%;
+}
+
+header ul{
+ list-style: none;
+    display: inline-flex;
+    margin-left:210px;
+    margin-top:-73px;
+    gap: 15px;
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+header ul li a {
+    font-size: 18px;
+  display: inline-block;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: teal;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+
+
+header ul li a:hover {
+  color:rgb(35, 69, 69);
+transition: ease 0.3s;
+}
+
+
+
+
+#options {
+    margin-top: 100px; 
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#options button {
+    padding: 10px 20px;
+    border: none;
+    background-color: teal;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#options button:hover {
+    background-color: #006666;
+}
+

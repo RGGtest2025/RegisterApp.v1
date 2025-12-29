@@ -1,0 +1,12 @@
+@charset "UTF-8";
+footer {
+    color:white;
+    text-align: center;
+    align-content: center;
+    position: fixed;
+  bottom: 0;
+  left: 0;
+    height: 100px;
+    background-color: rgb(42, 42, 45);
+    width: 100%;
+}

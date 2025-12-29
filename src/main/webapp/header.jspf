@@ -1,0 +1,26 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="index.css">
+<meta charset="UTF-8">
+<title>Application</title>
+</head>
+<body>
+	<header>
+        <a href="index.jsp"><img src="https://1vw6xwas7c.ucarecd.net/55cf226b-79e2-4602-b6df-7a3d53f18666/8bac354e03904b529ccd5f9c46a311292.png"></a>
+        <ul>
+            
+            <li>
+                <a href="index.jsp"><b>About Us</b>
+            </a></li>
+           <li>
+                 <a href="index.jsp"><b>Contact</b></a>
+            </li>
+        </ul>
+    </header>
+   
+
+</body>
+</html>

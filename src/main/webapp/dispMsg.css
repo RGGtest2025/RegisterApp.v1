@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+/* Page background fix (optional but recommended) */
+body {
+    margin: 0;
+    padding: 0;
+    background: #f3f6f8;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+h1 {
+    margin-left: 180px;
+    margin-top: 70px;
+    color: white;
+    font-size: 22px;
+}
+
+/* MESSAGE LIST CONTAINER */
+#messageContainer {
+    background: white;
+    width: 80%;
+    margin-left: 160px;
+    margin-top: 15px;
+    margin-bottom: 90px; /* space for sticky input */
+    border-radius: 10px;
+    padding: 20px;
+    max-height: 65vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Sender name */
+#messageContainer h4 {
+    margin: 10px 0 2px;
+    color: #00695c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Message bubble */
+#messageContainer h6 {
+    margin: 0 0 12px;
+    padding: 10px 14px;
+    background: #e0f2f1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    display: inline-block;
+    max-width: 75%;
+}
+
+/* MESSAGE POST BAR (STICKY BOTTOM) */
+#messagePost {
+    position: fixed;
+    bottom: 100px;
+    left: 50px; 
+    width: calc(100% - 50px);
+    background: white;
+    padding: 15px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+/* Form layout */
+#messagePost form {
+    display: flex;
+    gap: 10px;
+}
+
+/* Input field */
+#messagePost input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Send button */
+#messagePost button {
+    background: #009688;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#messagePost button:hover {
+    background: #00796b;
+}
+button:disabled {
+    background: #00796b;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+

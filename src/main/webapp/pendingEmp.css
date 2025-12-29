@@ -1,0 +1,73 @@
+body{
+	margin:0px;
+}
+.employee-container {
+	margin-top:100px;
+	
+    width: 80%;
+   	margin-left:160px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 200px;
+}
+
+.employee-header,
+.employee-row {
+    display: grid;
+    grid-template-columns: 70px 140px 120px 180px 220px 160px 140px;
+    align-items: center;
+    padding: 12px 16px;
+}
+
+.employee-header {
+    background: #2c3e50;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.employee-row {
+    background: #fff;
+    margin-top: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.employee-row:hover {
+    background: #f9f9f9;
+}
+
+/* Checkbox */
+.employee-row input[type="checkbox"] {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* Buttons */
+.approve-row-btn {
+    background: #3498db;
+    border: none;
+    padding: 7px 16px;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.approve-row-btn:hover {
+    background: #2980b9;
+}
+
+.approve-selected-btn {
+    margin: 25px auto;
+    display: block;
+    padding: 12px 32px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    background: #2ecc71;
+    color: #fff;
+    cursor: pointer;
+}
+
+.approve-selected-btn:hover {
+    background: #27ae60;
+}
